@@ -1,0 +1,144 @@
+[
+  {
+    "id": "68741f2d-0770-454f-a1df-c7fa3eae6b2c",
+    "user_id": "anonymous",
+    "analysis_type": "symptoms",
+    "timestamp": "2026-05-19T15:48:15.633199",
+    "risk_level": "Urgent",
+    "condition": "hyperthyroidism",
+    "confidence": 80,
+    "result": {
+      "condition": "hyperthyroidism",
+      "risk_level": "Urgent",
+      "confidence": 80,
+      "explanation": "The patient's symptoms of severe fatigue, unexplained weight loss, anxiety, and sleep disturbances are commonly associated with hyperthyroidism. The presence of neck swelling or goiter further supports this condition. However, only a professional medical diagnosis can confirm this.",
+      "contributing_factors": [
+        "Fatigue / Low Energy",
+        "Unexplained Weight Loss",
+        "Anxiety / Nervousness",
+        "Sleep Disturbances",
+        "Neck Swelling / Goiter"
+      ],
+      "recommendations": [
+        "Schedule a doctor's appointment for a thorough examination and lab tests",
+        "Avoid self-medication and wait for a professional diagnosis",
+        "Prepare for potential thyroid function tests, such as TSH and free T4"
+      ],
+      "disclaimer": "This is an AI-assisted screening tool and not a substitute for professional medical diagnosis.",
+      "hybrid_analysis": false,
+      "note": "ML prediction unavailable, using AI-only analysis"
+    },
+    "inputs": {
+      "symptoms": [
+        {
+          "name": "Fatigue / Low Energy",
+          "severity": "severe"
+        },
+        {
+          "name": "Unexplained Weight Loss",
+          "severity": "moderate"
+        },
+        {
+          "name": "Anxiety / Nervousness",
+          "severity": "severe"
+        },
+        {
+          "name": "Sleep Disturbances",
+          "severity": "severe"
+        },
+        {
+          "name": "Neck Swelling / Goiter",
+          "severity": "moderate"
+        }
+      ],
+      "age": 50,
+      "gender": "female"
+    }
+  },
+  {
+    "id": "94c2c487-9bd0-46db-ac5a-da084df96fc5",
+    "user_id": "anonymous",
+    "analysis_type": "blood_report",
+    "timestamp": "2026-05-19T16:45:34.216950",
+    "risk_level": "Normal",
+    "condition": "normal",
+    "confidence": "90",
+    "result": {
+      "markers": [
+        {
+          "name": "TSH",
+          "value": 2.68,
+          "unit": "uIU/mL",
+          "status": "normal",
+          "reference_range": "0.4-4.0",
+          "explanation": "The TSH level is within the normal range, indicating that the pituitary gland is sending the correct signals to the thyroid gland."
+        },
+        {
+          "name": "T4",
+          "value": 7.6,
+          "unit": "ug/dL",
+          "status": "normal",
+          "reference_range": "5.0-12.0",
+          "explanation": "The T4 level is within the normal range, indicating that the thyroid gland is producing a normal amount of thyroxine."
+        },
+        {
+          "name": "Free T4",
+          "value": 1.31,
+          "unit": "ng/dL",
+          "status": "normal",
+          "reference_range": "0.8-1.8",
+          "explanation": "The Free T4 level is within the normal range, indicating that there is a normal amount of free thyroxine circulating in the blood."
+        },
+        {
+          "name": "Free T3",
+          "value": 2.9,
+          "unit": "pg/mL",
+          "status": "normal",
+          "reference_range": "2.3-4.2",
+          "explanation": "The Free T3 level is within the normal range, indicating that there is a normal amount of free triiodothyronine circulating in the blood."
+        }
+      ],
+      "overall_assessment": "The thyroid biomarker values indicate that the thyroid gland is functioning normally. The TSH, T4, Free T4, and Free T3 levels are all within their respective reference ranges. This suggests that the thyroid gland is producing the correct amount of thyroid hormones.",
+      "risk_level": "Normal",
+      "confidence": "90",
+      "condition": "normal",
+      "recommendations": [
+        "Schedule a follow-up appointment with your doctor to monitor your thyroid health.",
+        "Maintain a healthy diet and lifestyle to support thyroid function.",
+        "Consider getting tested again in 6-12 months to ensure that your thyroid health remains stable."
+      ],
+      "disclaimer": "This is an AI-assisted screening tool and not a substitute for professional medical diagnosis.",
+      "extraction_method": "image\u2192vision",
+      "hybrid_analysis": false
+    },
+    "inputs": {
+      "markers": [
+        {
+          "name": "T4",
+          "value": 7.6,
+          "unit": "ug/dL",
+          "raw_text": "Thyroxine (T4) 7.6 ug/dL"
+        },
+        {
+          "name": "Free T4",
+          "value": 1.31,
+          "unit": "ng/dL",
+          "raw_text": "T4, Free (Direct) 1.31 ng/dL"
+        },
+        {
+          "name": "TSH",
+          "value": 2.68,
+          "unit": "uIU/mL",
+          "raw_text": "TSH 2.680 uIU/mL"
+        },
+        {
+          "name": "Free T3",
+          "value": 2.9,
+          "unit": "pg/mL",
+          "raw_text": "Triiodothyronine, Free, Serum 2.9 pg/mL"
+        }
+      ],
+      "filename": "Expanded-Thyroid-LC.png"
+    }
+  }
+]
